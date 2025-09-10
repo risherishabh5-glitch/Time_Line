@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Timeline</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+  <style>
+    /* Custom styles for the timeline line */
+    .timeline-line {
+      height: 2px; 
+      background: linear-gradient(
+        to right,
+        #00b894 0%,
+        #0984e3 25%,
+        #0984e3 50%,
+        #0b83eb 75%,
+        #07b061 100% 
+      );
+    } 
+    body p{
+      background-color: rgb(247, 247, 247); 
+      box-shadow: 1px 5px 2px rgba(241, 240, 240, 0.979);  
+    }
+
+    p{
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      top: 20px;
+      text-transform: lowercase;
+      text-justify: inter-ideograph;
+    }
+  </style>
+</head>
+<body class="bg-white">
+  <div class="max-w-7xl mx-auto px-4 py-12">
+    <div class="relative flex justify-between items-start">
+      <!-- Timeline line -->
+      <div
+        aria-hidden="true"
+        class="absolute top-6 left-0 right-0 timeline-line"
+      ></div>
+
+      <!-- Timeline items -->
+      <div class="relative z-10 flex justify-between w-full max-w-5xl mx-auto">
+        <!-- Item 1 -->
+        <div class="flex flex-col items-center w-1/4">
+          <div class="w-4 h-4 rounded-full bg-[#00b894] border-2 border-[#00b894]"></div>
+           <div class="mt-3 text-center bg-white p-4 w-full max-w-[180px]">
+            <p class="text-[#0984e3] font-semibold text-small leading-5">1982</p>
+            <p class="text-xs text-[#333333] mt-1 leading-3">
+              Started as Medical Representative at Bevit Pharmaceuticals.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="flex flex-col items-center w-1/4">
+          <div class="w-4 h-4 rounded-full bg-[#0984e3] border-2 border-[#0984e3]"></div>
+          <div class="mt-3 text-center bg-white p-4 w-full max-w-[180px]">
+            <p class="text-[#0984e3] font-semibold text-small leading-5">1987</p>
+            <p class="text-xs text-[#333333] mt-1 leading-3">
+              Promoted to Area Manager, expanded Karnataka operations.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="flex flex-col items-center w-1/4">
+          <div class="w-4 h-4 rounded-full bg-[#0984e3] border-2 border-[#0984e3]"></div>
+          <div class="mt-3 text-center bg-white p-4 w-full max-w-[180px]">
+            <p class="text-[#0984e3] font-semibold text-small leadin-5">1994</p>
+            <p class="text-xs text-[#333333] mt-1 leading-4">
+              Became Regional Manager; led 25-member team.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="flex flex-col items-center w-1/4">
+          <div class="w-4 h-4 rounded-full bg-[#00b894] border-2 border-[#00b894]"></div>
+          <div class="mt-3 text-center bg-white p-4 w-full max-w-[180px]">
+            <p class="text-[#0984e3] font-semibold text-small eading-5l">1998</p>
+            <p class="text-xs text-[#333333] mt-1 leading-3">
+              Assigned Maharashtra region for business expansion.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
